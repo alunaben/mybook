@@ -1,0 +1,5 @@
+title: "My Project"
+author: "Alex Luna"
+logo: ""
+execute:
+  execute_notebooks: "off"
